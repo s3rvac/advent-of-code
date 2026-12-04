@@ -14,7 +14,7 @@ Note: There were only 12 days this year instead of the regular 25.
 | ---- | ---- | ---- | ---- |
 | 1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | [part 1](01/aoc01_part1.py), [part 2](01/aoc01_part2.py) | 0.1 seconds, 0.1 seconds |
 | 2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2)| [part 1](02/aoc02_part1.py), [part 2](02/aoc02_part2.py) | 0.1 seconds, 0.1 seconds |
-| 3 | [Foggy Forest](https://adventofcode.com/2026/day/3) | [part 1](03/aoc03_part1.py) | 0.1 seconds |
+| 3 | [Foggy Forest](https://adventofcode.com/2026/day/3) | [part 1](03/aoc03_part1.py), [part 2](03/aoc03_part2.py) | 0.1 seconds, 0.4 seconds |
 | 4 | | | |
 | 5 | | | |
 | 6 | | | |
