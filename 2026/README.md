@@ -16,7 +16,7 @@ Note: There were only 12 days this year instead of the regular 25.
 | 2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2)| [part 1](02/aoc02_part1.py), [part 2](02/aoc02_part2.py) | 0.1 seconds, 0.1 seconds |
 | 3 | [Foggy Forest](https://adventofcode.com/2026/day/3) | [part 1](03/aoc03_part1.py), [part 2](03/aoc03_part2.py) | 0.1 seconds, 0.4 seconds |
 | 4 | [Perilous Pier](https://adventofcode.com/2026/day/4) | [part 1](04/aoc04_part1.py), [part 2](04/aoc04_part2.py) | 0.1 seconds, 0.1 seconds |
-| 5 | [Rhytmic Factory](https://adventofcode.com/2026/day/5)| [part 1](05/aoc05_part1.py) | 0.1 seconds |
+| 5 | [Rhytmic Factory](https://adventofcode.com/2026/day/5)| [part 1](05/aoc05_part1.py), [part 2](05/aoc05_part2.py) | 0.1 seconds, 0.1 seconds |
 | 6 | | | |
 | 7 | | | |
 | 8 | | | |
