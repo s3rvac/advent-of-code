@@ -2,8 +2,6 @@
 # Advent of Code 2026, day 04, part 1
 #
 
-import itertools
-import re
 import textwrap
 import unittest
 
@@ -18,20 +16,22 @@ def parse_input(input):
 
 
 def get_required_number_of_instructions_for_barcode(barcode):
-    if set(barcode) == {"?"}:
-        # Only question marks -> we can choose any single color.
-        return 1
+    # We try every length of a sequence of colors (1, 2, ...). For each that
+    # length, we split the barcode into that many parts, and then check that
+    # each "column" matches, meaning that there is either '?' or the same color
+    # in every part.
+    for n in range(1, len(barcode)):
+        parts = [barcode[i : i + n] for i in range(0, len(barcode), n)]
 
-    # Try all the possible sequences of colors that appear in the barcode
-    # (there is no point in trying colors that do no appear in the barcode;
-    # those are irrelevant).
-    possible_colors = set(barcode) - {"?"}
-    for n in range(len(possible_colors), len(barcode)):
-        for seq in itertools.product(possible_colors, repeat=n):
-            seq = "".join(seq)
-            pattern = barcode.replace("?", ".") + ".*"
-            if re.fullmatch(pattern, seq * len(barcode)):
-                return len(seq)
+        valid = True
+        for i in range(len(parts[0])):
+            colors = {part[i] for part in parts if 0 <= i < len(part)}
+            if len(colors - {"?"}) > 1:
+                valid = False
+                break
+
+        if valid:
+            return n
 
     # No better option that the barcode itself.
     return len(barcode)
