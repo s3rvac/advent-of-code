@@ -38,7 +38,7 @@ def parse_input(input):
 
 
 def compute_numbers_reachable_via_buttons(buttons):
-    # Run a breadth-first search (BFS) over the numbers until there is no
+    # Run a depth-first search (DFS) over the numbers until there is no
     # number to expand.
     numbers = {0}
     to_visit = [0]
