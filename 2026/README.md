@@ -19,7 +19,7 @@ Note: There were only 12 days this year instead of the regular 25.
 | 5 | [Rhytmic Factory](https://adventofcode.com/2026/day/5)| [part 1](05/aoc05_part1.py), [part 2](05/aoc05_part2.py) | 0.1 seconds, 0.1 seconds |
 | 6 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | [part 1](06/aoc06_part1.py) | 0.1 seconds |
 | 7 | [Lava Flows](https://adventofcode.com/2026/day/7) | [part 1](07/aoc07_part1.py) | 0.1 seconds |
-| 8 | | | |
+| 8 | [Word Pass](https://adventofcode.com/2026/day/8) | [part 1](08/aoc08_part1.py) | 0.1 seconds |
 | 9 | | | |
 | 10 | | | |
 | 11 | | | |
