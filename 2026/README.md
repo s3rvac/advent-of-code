@@ -2,7 +2,7 @@
 
 My solutions to [Advent of Code 2026](https://adventofcode.com/2026/).
 
-They are implemented in [Python](https://www.python.org/) and tested with CPython 3.14 and PyPy 8.0. The runtimes are based on the faster of the two Python interpreters.
+They are implemented in [Python](https://www.python.org/) and tested with CPython 3.14.
 
 ## Solution Table
 
