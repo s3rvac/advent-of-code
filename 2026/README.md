@@ -22,5 +22,5 @@ Note: There were only 12 days this year instead of the regular 25.
 | 8 | [Word Pass](https://adventofcode.com/2026/day/8) | [part 1](08/aoc08_part1.py) | 0.1 seconds |
 | 9 | | | |
 | 10 | | | |
-| 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | [part 1](11/aoc11_part1.py) | 0.1 seconds |
+| 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | [part 1](11/aoc11_part1.py), [part 2](11/aoc11_part2.py) | 0.1 seconds, 0.4 seconds |
 | 12 | | | |
